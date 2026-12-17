@@ -1,5 +1,9 @@
 # Last Cookie Excuse: A One-Line Comedy Bout
 
+[![make.fun · u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
+[![rank](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/iosai2035/last-cookie-excuse-20261217/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
+[![reward](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/iosai2035/last-cookie-excuse-20261217/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
+
 Writes one funny line — an excuse for eating the last Christmas cookie —
 to `/output/entry.txt`.
 
@@ -27,3 +31,12 @@ python3 test_entry.py      # run the checks
 ```
 
 Stdlib only, no network.
+
+## Run
+
+```sh
+python3 main.py        # writes the winning one-liner to /output/entry.txt
+python3 test_entry.py  # verifies the output is a single, valid line
+```
+
+The output file contains exactly one line, ending with a newline.
